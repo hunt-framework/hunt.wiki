@@ -20,7 +20,7 @@
       - merge (hash: easy, cheap, enum: new ids for second table, store last id)
   - hash based
     - collisions
-      - propability (64 bit)
+      - probability (64 bit)
       - not that important in most use cases
       - MurMur hash
 
