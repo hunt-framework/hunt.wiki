@@ -4,7 +4,7 @@
 ### Design
 ### Implementation
 - ~~IndexImpl~~
-  - issues with this approach (serialization) *(u)*
+  - ~~issues with this approach (serialization)~~
 - ~~ContextMap~~
 - ~~ContextIndex~~
 - Index implementations
@@ -13,7 +13,7 @@
     - int index
     - date index
     - geo index
-- DocTable
+- DocTable *(u)*
   - holumbus results
   - difference enum <-> hash
       - no table for uri to id mapping
@@ -27,6 +27,13 @@
 ### Application
 ### Evaluation
 ### Conclusion
+
 ## Layout
-- Infosboxes?
+- infosboxes?
+- diagrams
 - Eidesstattliche Erklärung
+- submission date
+
+## Last minute check list
+- compile 3 times
+- signatures
