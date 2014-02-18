@@ -14,6 +14,7 @@
     - date index
     - geo index
 - DocTable *(u)*
+  - Document data type
   - holumbus results
   - difference enum <-> hash
       - no table for uri to id mapping
