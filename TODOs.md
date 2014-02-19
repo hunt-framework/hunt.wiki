@@ -13,6 +13,7 @@
     - int index
     - date index
     - geo index
+- ApiDocument
 - ~~DocTable~~
   - ~~Document data type~~
   - ~~holumbus results~~
