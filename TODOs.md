@@ -11,7 +11,7 @@
   - text index (StringMap)
   - proof of concept
     - int index
-    - date index
+    - ~~date index~~
     - geo index
 - ApiDocument
 - ~~DocTable~~
