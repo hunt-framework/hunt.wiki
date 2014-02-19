@@ -34,6 +34,7 @@
 - infosboxes?
 - diagrams
 - Eidesstattliche Erklärung
+- thesis title
 - submission date
 
 ## Last minute check list
