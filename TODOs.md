@@ -10,7 +10,7 @@
 - Index implementations
   - text index (StringMap)
   - proof of concept
-    - int index
+    - int index ???
     - ~~date index~~
     - geo index
 - ApiDocument
