@@ -1,5 +1,35 @@
 # Content
 ### Introduction
+- Overview
+  - what is holumbus?
+  - what is hayoo?
+  - what did they accomplish?
+
+- Motivation
+  (issues with holumbus)
+  - no live updates
+  - rigid index
+    - just one index implementation
+  - ease of use
+    - Holumbus requires
+      - intimite haskell knowledge
+      - knowledge of the internal data structures
+    - no live updates
+      - can the crawler "update" an index or just rebuilt from cache??
+        a single typo -> rebuild the whole index?
+- Goals
+  - identify and fix crashes and space leaks
+  - flexible index
+    - allow different index implementations
+    - allow special handling of "data types" (date, geo)
+    - easy way to add compression and change it
+      (without changing the index implementation)
+  - ease of use
+    - eDSL
+      (was that a goal at the beginning? maybe just mention it in the design chapter??)
+    - JSON API
+  - snapshots?
+
 ### Analysis
 ### Design
 ### Implementation
