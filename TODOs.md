@@ -68,3 +68,4 @@
 
 ## Questions
 - should we mention the ditched typeclass-less approach?
+- how should we reference (hackage) web links? footnote?
