@@ -66,6 +66,5 @@
 - thesis title
 - submission date
 
-## Last minute check list
-- compile 3 times
-- signatures
+## Questions
+- should we mention the ditched typeclass-less approach?
