@@ -8,11 +8,10 @@
 - ~~ContextMap~~
 - ~~ContextIndex~~
 - Index implementations
-  - text index (StringMap)
-  - proof of concept
-    - int index ???
-    - ~~date index~~
-    - geo index
+  - ~~text index (StringMap)~~
+  - ~~int index~~
+  - ~~date index~~
+  - geo index
 - ApiDocument
 - ~~DocTable~~
   - ~~Document data type~~
