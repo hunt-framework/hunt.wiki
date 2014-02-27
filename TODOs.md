@@ -59,6 +59,9 @@
 ### Evaluation
 ### Conclusion
 
+## Assorted conent
+- moving the mvar for more granular access
+
 ## Layout
 - infosboxes?
 - diagrams
