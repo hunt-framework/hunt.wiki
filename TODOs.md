@@ -65,7 +65,7 @@
 ## Layout
 - infosboxes?
 - diagrams
-- Eidesstattliche Erklärung
+- ~~Eidesstattliche Erklärung~~
 - thesis title
 - submission date
 
