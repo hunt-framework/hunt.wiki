@@ -56,7 +56,7 @@
       - ~~MurMur hash~~
 
 ### Application
-### Evaluation
+### Evaluation & Benchmark
 ### Conclusion
 
 ## Assorted conent
@@ -72,3 +72,6 @@
 ## Questions
 - should we mention the ditched typeclass-less approach?
 - ~~how should we reference (hackage) web links? footnote?~~
+
+## Random stuff
+- "evaluation and benchmark" chapter may need a more appropriate name - strictness stuff is neither evaluation nor benchmark material
