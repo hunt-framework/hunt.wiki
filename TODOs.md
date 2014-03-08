@@ -67,7 +67,7 @@
 - diagrams
 - ~~Eidesstattliche Erklärung~~
 - thesis title
-- submission date
+- ~~submission date~~
 
 ## Questions
 - should we mention the ditched typeclass-less approach?
