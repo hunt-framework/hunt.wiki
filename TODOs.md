@@ -60,7 +60,8 @@
 ### Conclusion
 
 ## Assorted conent
-- moving the mvar for more granular access
+- ~~moving the mvar for more granular access~~
+-- replace \$ with simple dollar signs in code listings (broken syntax highlighting)
 
 ## Layout
 - infosboxes?
