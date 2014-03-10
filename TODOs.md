@@ -59,15 +59,16 @@
 ### Evaluation & Benchmark
 ### Conclusion
 
-## Assorted conent
+## Assorted content
 - ~~moving the mvar for more granular access~~
--- replace \$ with simple dollar signs in code listings (broken syntax highlighting)
+
 
 ## Layout
 - infosboxes?
 - diagrams
 - ~~Eidesstattliche Erklärung~~
 - thesis title
+- replace \$ with simple dollar signs in code listings (broken syntax highlighting)
 - ~~submission date~~
 
 ## Questions
