@@ -66,8 +66,8 @@
 ## Layout
 - infosboxes?
 - diagrams
-- ~~Eidesstattliche Erklärung~~
-- thesis title
+- Eidesstattliche Erklärung englisch?
+- ~~thesis title~~
 - replace \$ with simple dollar signs in code listings (broken syntax highlighting)
 - ~~submission date~~
 
